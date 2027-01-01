@@ -1,0 +1,36 @@
+{
+  "name": "fulfilliq",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev:api": "node --watch api/src/server.ts",
+    "dev:web": "vite web --host 127.0.0.1",
+    "build": "tsc -p api/tsconfig.json && tsc -p web/tsconfig.json && vite build web",
+    "start": "node api/dist/server.js",
+    "test": "node --test api/src/*.test.ts",
+    "load": "node api/src/cli.ts load",
+    "benchmark": "node api/src/cli.ts benchmark"
+  },
+  "dependencies": {
+    "csv-parse": "^7.0.3",
+    "express": "^5.3.0",
+    "lucide-react": "^1.98.0",
+    "oracledb": "^26.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "@types/oracledb": "^26.1.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
