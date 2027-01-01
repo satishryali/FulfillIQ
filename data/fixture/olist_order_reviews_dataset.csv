@@ -1,0 +1,4 @@
+"review_id","order_id","review_score","review_comment_title","review_comment_message","review_creation_date","review_answer_timestamp"
+"f0000000000000000000000000000001","e0000000000000000000000000000001","5","Tudo certo","Chegou bem, obrigado!","2018-04-05 00:00:00","2018-04-05 00:00:00"
+"f0000000000000000000000000000002","e0000000000000000000000000000002","2","","A entrega atrasou.
+O produto chegou intacto.","2018-04-11 00:00:00","2018-04-11 00:00:00"

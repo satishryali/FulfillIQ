@@ -1,0 +1,341 @@
+{
+  "summary": {
+    "totalOrders": 4,
+    "totalRevenue": 367,
+    "deliveredOrders": 2,
+    "delayedOrders": 1,
+    "cancelledOrders": 1,
+    "averageDeliveryDays": 5.5,
+    "averageReviewScore": 3.5,
+    "topSellers": [
+      {
+        "sellerId": "b0000000000000000000000000000001",
+        "city": "sao paulo",
+        "state": "SP",
+        "orderCount": 2,
+        "revenue": 240
+      },
+      {
+        "sellerId": "b0000000000000000000000000000002",
+        "city": "curitiba",
+        "state": "PR",
+        "orderCount": 1,
+        "revenue": 75
+      }
+    ],
+    "worstSellers": [
+      {
+        "sellerId": "b0000000000000000000000000000002",
+        "city": "curitiba",
+        "state": "PR",
+        "orderCount": 1,
+        "delayedOrders": 1,
+        "deliveredOrders": 1,
+        "averageDelayDays": 3
+      },
+      {
+        "sellerId": "b0000000000000000000000000000001",
+        "city": "sao paulo",
+        "state": "SP",
+        "orderCount": 2,
+        "delayedOrders": 0,
+        "deliveredOrders": 1,
+        "averageDelayDays": 0
+      }
+    ]
+  },
+  "orders": [
+    {
+      "orderId": "e0000000000000000000000000000004",
+      "customerId": "c0000000000000000000000000000004",
+      "status": "shipped",
+      "purchasedAt": "2018-04-04T00:00:00",
+      "deliveryStatus": "pending",
+      "paymentTotal": 115
+    },
+    {
+      "orderId": "e0000000000000000000000000000003",
+      "customerId": "c0000000000000000000000000000003",
+      "status": "canceled",
+      "purchasedAt": "2018-04-03T00:00:00",
+      "deliveryStatus": "cancelled",
+      "paymentTotal": 0
+    },
+    {
+      "orderId": "e0000000000000000000000000000002",
+      "customerId": "c0000000000000000000000000000002",
+      "status": "delivered",
+      "purchasedAt": "2018-04-02T00:00:00",
+      "deliveryStatus": "delayed",
+      "paymentTotal": 95
+    },
+    {
+      "orderId": "e0000000000000000000000000000001",
+      "customerId": "c0000000000000000000000000000001",
+      "status": "delivered",
+      "purchasedAt": "2018-04-01T00:00:00",
+      "deliveryStatus": "on_time",
+      "paymentTotal": 157
+    }
+  ],
+  "sellers": [
+    {
+      "sellerId": "b0000000000000000000000000000001",
+      "city": "sao paulo",
+      "state": "SP",
+      "orderCount": 2,
+      "revenue": 240,
+      "freight": 32,
+      "averageDelayDays": 0,
+      "averageReviewScore": 5,
+      "cancellationRate": 0
+    },
+    {
+      "sellerId": "b0000000000000000000000000000002",
+      "city": "curitiba",
+      "state": "PR",
+      "orderCount": 1,
+      "revenue": 75,
+      "freight": 20,
+      "averageDelayDays": 3,
+      "averageReviewScore": 2,
+      "cancellationRate": 0
+    }
+  ],
+  "categories": {
+    "freightPercentage": 14.17,
+    "categories": [
+      {
+        "category": "housewares",
+        "units": 3,
+        "revenue": 240,
+        "averageReviewScore": 5,
+        "freightPercentage": 11.76
+      },
+      {
+        "category": "sports_leisure",
+        "units": 1,
+        "revenue": 75,
+        "averageReviewScore": 2,
+        "freightPercentage": 21.05
+      }
+    ],
+    "monthlyRevenue": [
+      {
+        "month": "2018-04",
+        "revenue": 315
+      }
+    ],
+    "topProducts": [
+      {
+        "productId": "d0000000000000000000000000000001",
+        "category": "housewares",
+        "units": 2,
+        "revenue": 200
+      },
+      {
+        "productId": "d0000000000000000000000000000002",
+        "category": "sports_leisure",
+        "units": 1,
+        "revenue": 75
+      },
+      {
+        "productId": "d0000000000000000000000000000003",
+        "category": "housewares",
+        "units": 1,
+        "revenue": 40
+      }
+    ]
+  },
+  "details": [
+    {
+      "orderId": "e0000000000000000000000000000004",
+      "status": "shipped",
+      "deliveryStatus": "pending",
+      "purchasedAt": "2018-04-04T00:00:00",
+      "approvedAt": "2018-04-04T00:00:00",
+      "carrierPickupAt": "2018-04-05T00:00:00",
+      "deliveredAt": null,
+      "estimatedAt": "2018-04-14T00:00:00",
+      "customer": {
+        "id": "c0000000000000000000000000000004",
+        "uniqueId": "a0000000000000000000000000000004",
+        "zip": "13010",
+        "city": "campinas",
+        "state": "SP"
+      },
+      "sellers": [
+        {
+          "id": "b0000000000000000000000000000001",
+          "zip": "01001",
+          "city": "sao paulo",
+          "state": "SP"
+        }
+      ],
+      "items": [
+        {
+          "itemId": 1,
+          "productId": "d0000000000000000000000000000001",
+          "sellerId": "b0000000000000000000000000000001",
+          "category": "housewares",
+          "shippingLimitAt": "2018-04-07T00:00:00",
+          "price": 100,
+          "freight": 15
+        }
+      ],
+      "payments": [
+        {
+          "sequence": 1,
+          "type": "credit_card",
+          "installments": 1,
+          "value": 115
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "orderId": "e0000000000000000000000000000003",
+      "status": "canceled",
+      "deliveryStatus": "cancelled",
+      "purchasedAt": "2018-04-03T00:00:00",
+      "approvedAt": "2018-04-03T00:00:00",
+      "carrierPickupAt": null,
+      "deliveredAt": null,
+      "estimatedAt": "2018-04-12T00:00:00",
+      "customer": {
+        "id": "c0000000000000000000000000000003",
+        "uniqueId": "a0000000000000000000000000000003",
+        "zip": "80010",
+        "city": "curitiba",
+        "state": "PR"
+      },
+      "sellers": [],
+      "items": [],
+      "payments": [],
+      "reviews": []
+    },
+    {
+      "orderId": "e0000000000000000000000000000002",
+      "status": "delivered",
+      "deliveryStatus": "delayed",
+      "purchasedAt": "2018-04-02T00:00:00",
+      "approvedAt": "2018-04-02T00:00:00",
+      "carrierPickupAt": "2018-04-03T00:00:00",
+      "deliveredAt": "2018-04-10T00:00:00",
+      "estimatedAt": "2018-04-07T00:00:00",
+      "customer": {
+        "id": "c0000000000000000000000000000002",
+        "uniqueId": "a0000000000000000000000000000002",
+        "zip": "20040",
+        "city": "rio de janeiro",
+        "state": "RJ"
+      },
+      "sellers": [
+        {
+          "id": "b0000000000000000000000000000002",
+          "zip": "80010",
+          "city": "curitiba",
+          "state": "PR"
+        }
+      ],
+      "items": [
+        {
+          "itemId": 1,
+          "productId": "d0000000000000000000000000000002",
+          "sellerId": "b0000000000000000000000000000002",
+          "category": "sports_leisure",
+          "shippingLimitAt": "2018-04-04T00:00:00",
+          "price": 75,
+          "freight": 20
+        }
+      ],
+      "payments": [
+        {
+          "sequence": 1,
+          "type": "boleto",
+          "installments": 1,
+          "value": 95
+        }
+      ],
+      "reviews": [
+        {
+          "id": "f0000000000000000000000000000002",
+          "score": 2,
+          "title": null,
+          "message": "A entrega atrasou.\nO produto chegou intacto.",
+          "createdAt": "2018-04-11T00:00:00",
+          "answeredAt": "2018-04-11T00:00:00"
+        }
+      ]
+    },
+    {
+      "orderId": "e0000000000000000000000000000001",
+      "status": "delivered",
+      "deliveryStatus": "on_time",
+      "purchasedAt": "2018-04-01T00:00:00",
+      "approvedAt": "2018-04-01T00:00:00",
+      "carrierPickupAt": "2018-04-02T00:00:00",
+      "deliveredAt": "2018-04-04T00:00:00",
+      "estimatedAt": "2018-04-06T00:00:00",
+      "customer": {
+        "id": "c0000000000000000000000000000001",
+        "uniqueId": "a0000000000000000000000000000001",
+        "zip": "01001",
+        "city": "sao paulo",
+        "state": "SP"
+      },
+      "sellers": [
+        {
+          "id": "b0000000000000000000000000000001",
+          "zip": "01001",
+          "city": "sao paulo",
+          "state": "SP"
+        }
+      ],
+      "items": [
+        {
+          "itemId": 1,
+          "productId": "d0000000000000000000000000000001",
+          "sellerId": "b0000000000000000000000000000001",
+          "category": "housewares",
+          "shippingLimitAt": "2018-04-03T00:00:00",
+          "price": 100,
+          "freight": 12
+        },
+        {
+          "itemId": 2,
+          "productId": "d0000000000000000000000000000003",
+          "sellerId": "b0000000000000000000000000000001",
+          "category": "housewares",
+          "shippingLimitAt": "2018-04-03T00:00:00",
+          "price": 40,
+          "freight": 5
+        }
+      ],
+      "payments": [
+        {
+          "sequence": 1,
+          "type": "credit_card",
+          "installments": 2,
+          "value": 150
+        },
+        {
+          "sequence": 2,
+          "type": "voucher",
+          "installments": 1,
+          "value": 7
+        }
+      ],
+      "reviews": [
+        {
+          "id": "f0000000000000000000000000000001",
+          "score": 5,
+          "title": "Tudo certo",
+          "message": "Chegou bem, obrigado!",
+          "createdAt": "2018-04-05T00:00:00",
+          "answeredAt": "2018-04-05T00:00:00"
+        }
+      ]
+    }
+  ]
+}

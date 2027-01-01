@@ -1,0 +1,4 @@
+"product_id","product_category_name","product_name_lenght","product_description_lenght","product_photos_qty","product_weight_g","product_length_cm","product_height_cm","product_width_cm"
+"d0000000000000000000000000000001","casa","20","40","1","400","16","6","14"
+"d0000000000000000000000000000002","esporte","25","42","2","180","17","10","12"
+"d0000000000000000000000000000003","casa","20","33","1","500","20","7","13"
